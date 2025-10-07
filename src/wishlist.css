@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #eddec4;
+}
+
+.wishlist {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.wishlist h1 {
+    position: absolute;
+    top: 14%;
+    text-align: left;
+    color: #5a360d;
+}
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.product {
+    height: 470px;
+    flex: 1 1 calc(30% - 20px);
+    box-sizing: border-box;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #fff;
+    text-align: center;
+    margin-bottom: 30px; /* Increase the bottom margin */
+}
+
+.product img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+.owner-name, .address, .price {
+    margin-top: 10px;
+    align-self: center;
+    color: #5a360d;
+}
+
+.main-heading {
+    text-align: center;
+    color: #333;
+    position: absolute;
+}

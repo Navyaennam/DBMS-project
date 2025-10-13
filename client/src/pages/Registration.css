@@ -1,0 +1,171 @@
+.reg-root {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #e6f0ff 0%, #ffffff 60%, #e6ffe6 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+.reg-container {
+  width: 100%;
+  max-width: 1000px;
+  text-align: center;
+}
+
+.reg-header {
+  margin-bottom: 48px;
+}
+
+.reg-title {
+  font-size: 36px;
+  font-weight: 800;
+  color: #0a3d91;
+  margin: 0 0 16px;
+  letter-spacing: -0.02em;
+}
+
+.reg-subtitle {
+  font-size: 18px;
+  color: #475569;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.reg-buttons {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  margin-bottom: 48px;
+}
+
+@media (min-width: 768px) {
+  .reg-buttons {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+}
+
+.reg-button-card {
+  background: #ffffff;
+  border: 2px solid transparent;
+  border-radius: 20px;
+  padding: 32px 24px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.reg-button-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.reg-button-card.volunteer {
+  border-color: #10b981;
+}
+
+.reg-button-card.volunteer:hover {
+  border-color: #059669;
+  background: linear-gradient(135deg, #f0fdf4 0%, #ffffff 100%);
+}
+
+.reg-button-card.admin {
+  border-color: #1e40af;
+}
+
+.reg-button-card.admin:hover {
+  border-color: #1e3a8a;
+  background: linear-gradient(135deg, #eff6ff 0%, #ffffff 100%);
+}
+
+.reg-button-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.reg-button-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0 0 12px;
+  color: #1f2937;
+}
+
+.reg-button-description {
+  font-size: 16px;
+  color: #6b7280;
+  margin: 0 0 20px;
+  line-height: 1.6;
+}
+
+.reg-button-arrow {
+  font-size: 24px;
+  font-weight: 700;
+  color: #9ca3af;
+  transition: all 0.3s ease;
+}
+
+.reg-button-card:hover .reg-button-arrow {
+  color: #374151;
+  transform: translateX(4px);
+}
+
+.reg-button-card.volunteer:hover .reg-button-arrow {
+  color: #059669;
+}
+
+.reg-button-card.admin:hover .reg-button-arrow {
+  color: #1e3a8a;
+}
+
+.reg-footer {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 24px;
+}
+
+.reg-info {
+  margin: 0;
+  color: #6b7280;
+  font-size: 16px;
+}
+
+.reg-link {
+  color: #0a66c2;
+  text-decoration: none;
+  font-weight: 500;
+  margin: 0 4px;
+}
+
+.reg-link:hover {
+  text-decoration: underline;
+}
+
+/* Mobile responsive adjustments */
+@media (max-width: 640px) {
+  .reg-root {
+    padding: 16px 12px;
+  }
+  
+  .reg-title {
+    font-size: 28px;
+  }
+  
+  .reg-subtitle {
+    font-size: 16px;
+  }
+  
+  .reg-button-card {
+    padding: 24px 20px;
+  }
+  
+  .reg-button-title {
+    font-size: 20px;
+  }
+  
+  .reg-button-description {
+    font-size: 14px;
+  }
+}

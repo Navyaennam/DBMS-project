@@ -1,0 +1,245 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+
+.home-root {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #e6f0ff 0%, #ffffff 60%, #e6ffe6 100%);
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+.hero {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 4px 4px 28px;
+  text-align: center;
+}
+
+.hero-logo {
+  height: 96px;
+  width: auto;
+  margin: 0 auto 12px;
+
+}
+
+.hero-title {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #0f172a;
+  margin: 0 0 8px;
+}
+
+.hero-subtitle {
+  color: #475569;
+  max-width: 720px;
+  margin: 0 auto 20px;
+}
+
+.hero-carousel {
+  max-width: 3000px;
+  max-height: 2000px;
+  margin: 0 auto;
+}
+
+.carousel-image {
+  width: 5000px;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.access-card {
+  margin: 24px auto 0;
+  max-width: 920px;
+  background: #ffffffd9;
+  backdrop-filter: blur(6px);
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(16, 61, 122, 0.15);
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .access-card {
+    grid-template-columns: 1fr 1px 1fr;
+    gap: 0;
+  }
+}
+
+.divider {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .divider {
+    display: block;
+    width: 1px;
+    background: #b1c1dc;
+  }
+}
+
+.access-section {
+  padding: 8px 12px;
+}
+
+.access-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #475569;
+  margin: 0 0 10px;
+}
+
+.access-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 22px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  transition: transform 0.15s ease, box-shadow 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+  box-shadow: 0 6px 16px rgba(10, 61, 145, 0.15);
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 20px rgba(10, 61, 145, 0.18);
+}
+
+.btn-primary {
+  background: #0a66c2;
+  color: #ffffff;
+}
+
+.btn-outline {
+  background: #e8f1ff;
+  color: #0a66c2;
+  border: 1px solid #c9dcff;
+}
+.home-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px 16px;
+  background: linear-gradient(180deg, #e6f0ff 0%, #ffffff 60%);
+}
+
+.home-box {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(16, 61, 122, 0.15);
+  max-width: 880px;
+}
+
+.nirmaan-logo {
+  width: 250px;
+  height: 250px;
+  object-fit: contain;
+  margin: 0 auto 0.25px;
+  display: block;
+}
+
+.home-title {
+  margin: 2px 0 2px;
+  font-size: 28px;
+  color: #0a3d91;
+}
+
+.org-description {
+  color: #204a89;
+  line-height: 1.6;
+  margin-bottom: 0.5px;
+}
+
+.home-buttons {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.home-btn {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  box-shadow: 0 6px 16px rgba(10, 61, 145, 0.15);
+  transition: transform 0.15s ease, box-shadow 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.home-btn.primary {
+  background-color: #0a66c2;
+  color: #ffffff;
+}
+
+.home-btn.secondary {
+  background-color: #e8f1ff;
+  color: #0a66c2;
+  border: 1px solid #c9dcff;
+}
+
+.home-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 20px rgba(10, 61, 145, 0.18);
+}
+
+.info-section {
+  padding: 56px 16px;
+  background: #ffffff;
+}
+
+.info-section.light {
+  background: #f7faff;
+}
+
+.section-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.section-content h2 {
+  color: #0a3d91;
+  margin-bottom: 12px;
+}
+
+.section-content p {
+  color: #1d3359;
+  line-height: 1.7;
+}
+
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  color: #1d3359;
+}
+
+.contact-list li {
+  margin-bottom: 8px;
+}
+
+@media (max-width: 640px) {
+  .home-box {
+    padding: 24px;
+  }
+
+  .home-title {
+    font-size: 22px;
+  }
+}
